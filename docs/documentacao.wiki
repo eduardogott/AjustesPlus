@@ -1,0 +1,119 @@
+{{Info/Script de usuário
+|nome               = AjustesPlus
+|descrição          = Ajustes de manutenção com um clique:<br/>fontes mortas, referências, ligações e wikitexto
+|autor              = [[Usuário:Hyperxzy|Hyperxzy]]
+|estado             = beta
+|temas              = Todos
+|versão             = 0.1.0
+|código             = [[Usuário:Hyperxzy/Scripts/AjustesPlus-loader.js]]
+|github             = eduardogott/AjustesPlus
+}}
+O '''AjustesPlus''' faz, com um clique no botão '''Ajustar''', os ajustes de manutenção que não têm controvérsia, e aponta o que precisa de olho humano. Ele é inspirado no [[Usuário:Dbastro/Ajustes.js|Ajustes.js]] de [[Usuário:Dbastro|Dbastro]] e [[Usuário:Luizdl|Luizdl]] (ver [[#Créditos|Créditos]]).
+
+Num clique, ele:
+* '''cuida das fontes mortas''': procura a captura mais próxima da data de acesso no Wayback Machine (e, com o [[#Verificador|verificador]], no [https://arquivo.pt Arquivo.pt]), preenche ''arquivourl'', ''arquivodata'' e ''urlmorta'', arquiva preventivamente as fontes vivas e corrige ''urlmorta'';
+* '''limpa as URLs''': tira rastreadores (utm, fbclid…), reduz ligações do Google Books, expande encurtadores e passa DOI, PMID e afins para os parâmetros da citação;
+* '''arruma as referências''': transforma refs nuas em citações completas, junta refs idênticas com um nome (''g1-1'', ''folha-3''), tira [1][1], o espaço antes de &lt;ref&gt; e ordena [3][1] → [1][3];
+* '''arruma o wikitexto''': ligações redundantes ou com caixa e acento errados, sobreligação, cabeçalhos, interwikis locais, categorias e parâmetros repetidos, opções de imagem inválidas e marcas de manutenção agrupadas;
+* '''sinaliza, sem mudar nada''': fontes da lista de [[WP:FNF]], a Wikipédia como fonte, conteúdo gerado por usuários, rastro de IA, datas incoerentes, esboço em artigo grande e imagem do Wikidata faltando na infocaixa.
+
+Nada acontece sem o clique, e nada é gravado sem você conferir: o AjustesPlus só muda o texto da caixa de edição. A lista completa, com exemplos de antes e depois, está em '''[[/Ajustes]]'''.
+
+== Instalação ==
+Adicione a linha abaixo à sua [[Especial:Minha página/common.js|common.js]]:
+
+<syntaxhighlight lang="javascript" copy>
+importScript('Usuário:Hyperxzy/Scripts/AjustesPlus-loader.js') // Ligação: [[Usuário:Hyperxzy/Scripts/AjustesPlus-loader.js]]
+</syntaxhighlight>
+
+Salve e recarregue a página. Na leitura, o script só acrescenta o item '''Ajustar''' ao menu '''Mais'''; os arquivos são carregados na edição.
+
+O AjustesPlus pode ser usado junto com o Ajustes.js: os dois botões convivem, e o AjustesPlus não repete a tradução de citações nem a uniformização de datas que o Ajustes.js faz.
+
+== Como usar ==
+=== O botão Ajustar ===
+Na edição em wikitexto, o botão '''Ajustar''' fica ao lado de "Mostrar alterações" e na barra do editor. Na leitura, use '''Mais → Ajustar''', que abre a edição e já roda os ajustes.
+
+O clique:
+# lê o texto da caixa de edição;
+# roda os ajustes ligados nas [[#Preferências|preferências]]. Os que consultam a rede (arquivos, Citoid, Wikidata) mostram o andamento;
+# troca o texto da caixa e acrescenta ao resumo de edição o que foi feito, por exemplo: ''AjustesPlus: rastreadores (3), refs repetidas (2), arquivo para ligação inativa'';
+# abre o painel.
+
+=== O painel ===
+* '''Ajustes feitos''': cada tipo de ajuste com o número de mudanças. Em '''ver''' aparece o antes e o depois de cada uma, e '''ir''' seleciona o trecho no editor.
+* '''Sinalizações''': o que precisa de decisão humana. Nada foi alterado. '''ir''' leva ao trecho; algumas têm um botão de ação, como '''Inserir imagem'''.
+* '''Avisos''': consultas que falharam ou passaram do limite.
+* Botões:
+** '''Mostrar alterações''' abre o diff de sempre.
+** '''Reaplicar sem os desmarcados''' refaz tudo a partir do texto original, sem os ajustes que você desmarcou.
+** '''Desfazer tudo''' volta o texto e o resumo de antes.
+** '''Preferências''' abre as [[#Preferências|preferências]].
+
+=== No editor visual ===
+Com o editor visual (ou o editor de wikitexto de 2017) aberto, use '''Mais → Ajustar'''. O painel mostra o que mudaria. '''Abrir no editor clássico''' leva o texto ajustado para a tela "Mostrar alterações" do editor clássico, onde você confere e grava.
+
+== Preferências ==
+No painel, '''Preferências''' guarda na sua conta:
+* quais ajustes rodam, cada um com ligar e desligar;
+* se o arquivo preventivo deve pedir capturas novas ao Internet Archive (desligado por padrão; precisa do verificador);
+* quantos dias, no máximo, entre a captura e a data de acesso no arquivo preventivo (padrão: 365);
+* o formato ao juntar marcas: <code><nowiki>{{Múltiplos problemas}}</nowiki></code>, que mantém a data de cada marca, ou <code><nowiki>{{Multitag}}</nowiki></code>;
+* a partir de quantos caracteres de prosa um <code><nowiki>{{Esboço}}</nowiki></code> é sinalizado (padrão: 5000);
+* o máximo de consultas externas por execução (padrão: 80);
+* o endereço do [[#Verificador|verificador]].
+
+Também dá para configurar no ''common.js'', antes do <code>importScript</code>:
+<syntaxhighlight lang="javascript">
+window.ajustesplusConfig = { desligados: [ 'sobreligacao' ], limiteEsboco: 8000 };
+</syntaxhighlight>
+O que for gravado pelo painel vale sobre o ''common.js''.
+
+== Verificador ==
+O navegador impõe dois limites a qualquer script:
+* por causa do CORS, ele não consegue descobrir se uma ligação de outro site responde nem para onde um encurtador leva;
+* a política de segurança (CSP) da Wikipédia só deixa os scripts falarem com alguns sites. O archive.org, o Wikidata, o doi.org e o Toolforge estão entre eles; o Arquivo.pt, o Crossref e o pedido de captura do Internet Archive (web.archive.org) não.
+
+O '''verificador''' é um serviço pequeno, sem dependências, que faz essas consultas no [[wikitech:Help:Toolforge|Toolforge]]. O código e as instruções estão em [https://github.com/eduardogott/AjustesPlus/tree/main/servicos/verificador servicos/verificador].
+
+Com o endereço dele nas preferências:
+* '''Corrigir urlmorta''' também troca ''sim'' ↔ ''não'' conforme a ligação responde, só com resposta clara: 200, 404/410 ou domínio que não existe;
+* '''Encurtadores''' troca a ligação encurtada pelo endereço final;
+* '''Arquivo para URL morta''' e '''Arquivo preventivo''' também procuram no Arquivo.pt, consultado primeiro para sites .pt;
+* o '''Arquivo preventivo''' pode pedir capturas novas, se a opção estiver ligada;
+* o '''Rastro de IA''' confere se o DOI é mesmo do trabalho citado (pelo Crossref).
+
+Sem ele, esses pontos ficam de fora ou só são sinalizados; todo o resto funciona igual.
+
+== Perguntas frequentes ==
+; Ele grava alguma coisa sozinho?
+: Não. O AjustesPlus só muda o texto da caixa de edição. Quem grava é você, depois de conferir.
+; Posso usar com o Ajustes.js?
+: Sim. São ferramentas diferentes e complementares.
+; Por que uma fonte foi marcada como não confiável?
+: Porque o domínio está na [[Wikipédia:Fontes não confiáveis/Lista|lista de fontes não confiáveis]], lida ao vivo a cada dia. A sinalização traz a ligação para a discussão que levou à inclusão. O AjustesPlus não muda a ref.
+; O "rastro de IA" quer dizer que o texto foi feito por IA?
+: Não necessariamente. É um indício para revisar, por exemplo uma URL com ''utm_source=chatgpt.com'' ou um DOI que não existe. Confira se a fonte diz o que o texto afirma.
+; Como os nomes das refs repetidas são escolhidos?
+: Pelo site da primeira URL e um número: ''g1-1'', ''folha-1'', ''uol-2''. Sem URL, pelo sobrenome do autor ou pela primeira palavra do título. Se uma das refs já tiver nome, ele é mantido.
+; Um ajuste fez algo errado. E agora?
+: Desmarque-o no painel e clique em '''Reaplicar sem os desmarcados''', ou em '''Desfazer tudo'''. Depois, conte em [[Usuário Discussão:Hyperxzy/AjustesPlus]], com o trecho, para que vire um teste e seja corrigido.
+
+== Limitações ==
+* Os serviços externos podem estar fora do ar ou lentos: o Wayback Machine, o Arquivo.pt, o Citoid, o Crossref e o Wikidata. O ajuste que depende deles avisa e os outros continuam.
+* O Arquivo.pt, o Crossref e o pedido de captura do Internet Archive só funcionam com o [[#Verificador|verificador]], por causa da política de segurança da Wikipédia.
+* A detecção de URL morta sem o verificador vale só para as já marcadas (''urlmorta'' ou <code><nowiki>{{Ligação inativa}}</nowiki></code>).
+* Refs fora de predefinição com ligação inativa só são sinalizadas, com a captura encontrada.
+* O editor visual não recebe o texto de volta: ele abre no editor clássico para gravar.
+
+== Relatar problemas ==
+Deixe uma mensagem em [[Usuário Discussão:Hyperxzy/AjustesPlus]] ou abra uma ''issue'' no [https://github.com/eduardogott/AjustesPlus/issues GitHub], com a página e o trecho (o painel mostra o antes e o depois).
+
+== Créditos ==
+O AjustesPlus é inspirado no '''[[Usuário:Dbastro/Ajustes.js|Ajustes.js]]''', de '''[[Usuário:Luizdl|Luizdl]]''' e '''[[Usuário:Dbastro|Dbastro]]''':
+* a ideia de um botão no editor que faz os ajustes incontroversos de uma vez e preenche o resumo de edição;
+* a técnica de abrir no editor clássico o resultado vindo do editor visual;
+* o cuidado com as convenções da pt.wiki nas citações.
+O código foi escrito do zero. A organização segue o [https://github.com/eduardogott/Ronda Ronda], de Little Sunshine, e as ferramentas vêm do [[Usuário:Hyperxzy/EADtools|EADtools]]. A lista de domínios vem de [[Wikipédia:Fontes não confiáveis]], e os parâmetros de citação do [[Módulo:Citação/CS1]].
+
+Código no [https://github.com/eduardogott/AjustesPlus GitHub], sob a licença MIT. O histórico de versões está em [[/Changelog]].

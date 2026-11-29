@@ -1,0 +1,98 @@
+Lista dos ajustes do [[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]] (versão 0.1.0), na ordem em que rodam, com exemplos de antes e depois. Cada um pode ser desligado nas preferências do painel. Os marcados como '''sinalização''' não alteram o texto: só aparecem no painel.
+
+<small>Página gerada a partir de [https://github.com/eduardogott/AjustesPlus/blob/main/docs/ajustes.wiki docs/ajustes.wiki]; edições feitas aqui são substituídas na próxima atualização.</small>
+
+== Fontes mortas e arquivamento ==
+{| class="wikitable"
+! Ajuste !! Antes !! Depois !! Observações
+|-
+| '''Corrigir urlmorta''' || <code><nowiki>|urlmorta=yes</nowiki></code>, <code><nowiki>|deadurl=no</nowiki></code>, <code><nowiki>|url-status=live</nowiki></code> || <code><nowiki>|urlmorta=sim</nowiki></code>, <code><nowiki>|urlmorta=não</nowiki></code> || O [[Módulo:Citação/CS1]] só entende "não"/"no" como viva; "live", "false" e o parâmetro vazio são lidos como morta. Com o [[Usuário:Hyperxzy/AjustesPlus#Verificador|verificador]], também troca sim ↔ não conforme a ligação responde.
+|-
+| '''Arquivo para URL morta''' || <code><nowiki>{{citar web |url=http://x.com/a |acessodata=1 de maio de 2012 |urlmorta=sim}}</nowiki></code> || <code><nowiki>… |urlmorta=sim |arquivourl=https://web.archive.org/web/20120420000000/http://x.com/a |arquivodata=20 de abril de 2012}}</nowiki></code> || Para URL com ''urlmorta'' morta ou seguida de <code><nowiki>{{Ligação inativa}}</nowiki></code> (que sai). Captura mais próxima da ''acessodata'', só com resposta 200. Com o verificador, também no Arquivo.pt, consultado primeiro para domínios .pt. ''arquivodata'' no formato da ''acessodata''.
+|-
+| '''Arquivo preventivo''' || <code><nowiki>{{citar web |url=https://x.com/a |acessodata=1 de março de 2015}}</nowiki></code> || <code><nowiki>… |arquivourl=https://web.archive.org/web/20150310…/https://x.com/a |arquivodata=10 de março de 2015 |urlmorta=não}}</nowiki></code> || Só capturas até N dias (padrão 365) da ''acessodata''; sem ela, posteriores à data de publicação. Não arquiva resolvedores (doi.org, PubMed…) nem o Google Books. Com o verificador, pode pedir capturas novas (preferência).
+|}
+
+== Fontes (sinalizações) ==
+{| class="wikitable"
+! Sinalização !! Quando aparece
+|-
+| '''Fontes não confiáveis''' || Domínio da [[Wikipédia:Fontes não confiáveis/Lista|lista de WP:FNF]] (lida ao vivo, guardada por um dia), também dentro de capturas de arquivo. Mostra o nome, a área e a ligação para a discussão.
+|-
+| '''Wikipédia como fonte''' || Qualquer Wikipédia, espelhos (Wikiwand, DBpedia, WikiZero, Alchetron…) e livros de editoras que compilam artigos da Wikipédia (Books LLC, Alphascript, Betascript…).
+|-
+| '''Outros tipos de fonte''' || Conteúdo gerado por usuários (Fandom, IMDb, Discogs, Genius, Find a Grave, Wikidata…), blogues e sites autopublicados, comunicados de imprensa (PR Newswire, Business Wire, DINO…), redes sociais e lojas.
+|-
+| '''Rastro de IA''' || <code>utm_source=chatgpt.com</code> (e de outros assistentes), restos como <code>oaicite</code>, <code>turn0search0</code> e 【…†…】, frases de assistente, lacunas de modelo, Markdown. Também DOI inexistente (doi.org), DOI de outro trabalho (Crossref, pelo verificador) e ISBN com dígito verificador errado. Roda sobre o texto original, antes de os rastreadores serem tirados.
+|-
+| '''Datas incoerentes''' || ''acessodata'', ''data'' ou ''arquivodata'' no futuro; acesso ou captura antes da publicação; ''acessodata'' anterior a 1995 numa citação com URL.
+|}
+
+== URLs ==
+{| class="wikitable"
+! Ajuste !! Antes !! Depois !! Observações
+|-
+| '''Encurtadores''' || <code><nowiki>https://bit.ly/3abc</nowiki></code> || <code><nowiki>https://exemplo.com/noticia</nowiki></code> || Precisa do verificador; sem ele, sinaliza. O endereço final também passa pelos rastreadores.
+|-
+| '''Rastreadores''' || <code><nowiki>https://x.com/a?id=5&utm_source=tw&fbclid=AbC</nowiki></code> || <code><nowiki>https://x.com/a?id=5</nowiki></code> || utm_*, fbclid, gclid, msclkid, igshid, mc_cid, _ga, cmpid, xtor, <code>#:~:text=</code>…; por site: <code>si=</code> do YouTube e do Spotify, <code>s=</code> do X/Twitter, parâmetros de afiliado da Amazon. URLs de arquivo não são tocadas.
+|-
+| '''Google Books''' || <code><nowiki>https://books.google.com.br/books?id=AbC&pg=PA10&dq=x&hl=pt-BR&sa=X&ved=…#v=onepage&q=termo&f=false</nowiki></code> || <code><nowiki>https://books.google.com.br/books?id=AbC&pg=PA10#v=onepage&q=termo&f=false</nowiki></code> || Mantém id, página e a busca dentro do livro. <code>google.com/books/edition/…/ID</code> vira o formato clássico.
+|-
+| '''Identificadores da URL''' || <code><nowiki>{{citar periódico |url=https://doi.org/10.1000/xyz |acessodata=…}}</nowiki></code> || <code><nowiki>{{citar periódico |doi=10.1000/xyz}}</nowiki></code> || DOI, PMID, PMC, arXiv, JSTOR, HDL e OCLC. A URL sai (com ''acessodata'') só quando leva apenas ao resolvedor e não há arquivo; URL de editora com DOI fica e ganha o ''doi''. Valor diferente do já existente: sinaliza.
+|}
+
+== Referências ==
+{| class="wikitable"
+! Ajuste !! Antes !! Depois !! Observações
+|-
+| '''Refs nuas → citação''' || <code><nowiki><ref>https://g1.globo.com/x.ghtml</ref></nowiki></code> || <code><nowiki><ref>{{citar web |último=… |primeiro=… |título=… |obra=G1 |data=… |url=… |acessodata=…}}</ref></nowiki></code> || Pelo [[mw:Citoid|Citoid]]. Livros viram <code><nowiki>{{citar livro}}</nowiki></code> e artigos científicos <code><nowiki>{{citar periódico}}</nowiki></code>. Título de página de erro ("404", "Access denied"…) não é usado; sem dados, sinaliza.
+|-
+| '''Campo obra/publicado''' || <code><nowiki>|obra=folha.uol.com.br</nowiki></code> || <code><nowiki>|obra=[[Folha de S.Paulo]]</nowiki></code> || Ligação só na primeira ocorrência e só se o artigo existe e não é desambiguação. Citação web sem obra, de veículo conhecido, ganha o nome. Cerca de 90 veículos e instituições, ampliáveis por configuração.
+|-
+| '''Refs repetidas''' || <code><nowiki>a<ref>X</ref> b<ref>X</ref></nowiki></code> || <code><nowiki>a<ref name="g1-1">X</ref> b<ref name="g1-1" /></nowiki></code> || Nome com o site e um número (g1-1, folha-3, uol-2); sem URL, o sobrenome do autor. Nome já existente é mantido; nunca repete um nome do artigo.
+|-
+| '''[1][1] na mesma frase''' || <code><nowiki>texto<ref name="a" /><ref name="a" /></nowiki></code> || <code><nowiki>texto<ref name="a" /></nowiki></code> || Repetida na mesma frase, mas separada por texto: sinaliza.
+|-
+| '''Espaço antes de &lt;ref&gt;''' || <code><nowiki>texto <ref>…</ref></nowiki></code> || <code><nowiki>texto<ref>…</ref></nowiki></code> || Não mexe depois de "=" ou "&#124;", no começo de listas nem em linhas pré-formatadas.
+|-
+| '''Ordenar refs''' || <code>[3][1]</code> || <code>[1][3]</code> || Pela numeração que o MediaWiki dá (primeira aparição de cada nome, em cada grupo).
+|}
+
+== Ligações e wikitexto ==
+{| class="wikitable"
+! Ajuste !! Antes !! Depois !! Observações
+|-
+| '''Parâmetros duplicados''' || <code><nowiki>{{Info/X | nome = A | nome = A | imagem = | imagem = B.jpg}}</nowiki></code> || <code><nowiki>{{Info/X | nome = A | imagem = B.jpg}}</nowiki></code> || Em qualquer predefinição. Valores diferentes: sinaliza.
+|-
+| '''Ligações %-codificadas''' || <code><nowiki>[[Fo%C3%A3o]]</nowiki></code> || <code><nowiki>[[Foão]]</nowiki></code> ||
+|-
+| '''Ligações''' || <code><nowiki>[[Foo|Foo]] [[Foo|Foos]] [[Foo_bar|x]] [https://pt.wikipedia.org/wiki/Foo Foo]</nowiki></code> || <code><nowiki>[[Foo]] [[Foo]]s [[Foo bar|x]] [[Foo]]</nowiki></code> || Ligação para a própria página vira texto. <code><nowiki>[[Foo|]]</nowiki></code> e ligações com âncora ficam.
+|-
+| '''Ligações com caixa ou acento errado''' || <code><nowiki>[[Sao Paulo]]</nowiki></code>, <code><nowiki>[[Partido dos trabalhadores]]</nowiki></code> || <code><nowiki>[[São Paulo]]</nowiki></code>, <code><nowiki>[[Partido dos Trabalhadores|Partido dos trabalhadores]]</nowiki></code> || Só ligação vermelha cujo artigo existe com outra caixa ou acentuação. Acento: o texto também ganha os acentos; caixa: o texto fica como estava.
+|-
+| '''Sobreligação''' || <code><nowiki>[[A]] … [[A]] … [[A]]</nowiki></code> || <code><nowiki>[[A]] … A … A</nowiki></code> || Ficam a primeira ligação da introdução e a primeira do corpo. Infocaixas, tabelas, listas, legendas, refs e seções como "Ver também" não contam.
+|-
+| '''Cabeçalhos''' || <code><nowiki>== '''História:''' ==</nowiki></code>, <code><nowiki>=== [[X|Y]] ====</nowiki></code> || <code><nowiki>== História ==</nowiki></code>, <code><nowiki>=== Y ===</nowiki></code> || Seção vazia com o mesmo título de outra sai (ex.: dois "Referências"). Nível 1: sinaliza.
+|-
+| '''Interwikis locais''' || <code><nowiki>[[en:Foo]]</nowiki></code> || — || Só quando a página tem item no Wikidata; sem item, sinaliza.
+|-
+| '''Categorias duplicadas''' || <code><nowiki>[[Categoria:A]] [[Categoria:A|z]]</nowiki></code> || <code><nowiki>[[Categoria:A|z]]</nowiki></code> || Chaves de ordenação diferentes: sinaliza.
+|-
+| '''Opções de imagem''' || <code><nowiki>[[Ficheiro:A.jpg|thumb|thumb||250 px|legenda]]</nowiki></code> || <code><nowiki>[[Ficheiro:A.jpg|thumb|250px|legenda]]</nowiki></code> || Opções que se contradizem (duas larguras, esquerda e direita) ou desconhecidas antes da legenda: sinaliza.
+|}
+
+== Manutenção ==
+{| class="wikitable"
+! Ajuste !! Antes !! Depois !! Observações
+|-
+| '''Três ou mais marcas no topo''' || <code><nowiki>{{Sem fontes|data=…}} {{Wikificação|data=…}} {{Revisão|data=…}}</nowiki></code> || <code><nowiki>{{Múltiplos problemas| {{Sem fontes|data=…}} {{Wikificação|data=…}} {{Revisão|data=…}} }}</nowiki></code> || Mantém a data de cada marca. Com <code><nowiki>{{Multitag}}</nowiki></code> nas preferências: <code><nowiki>{{Multitag|sfontes|wkf|rev|data=…}}</nowiki></code> (data mais antiga). Marca solta perto de um <code><nowiki>{{Múltiplos problemas}}</nowiki></code> existente entra nele.
+|-
+| '''<nowiki>{{Esboço}}</nowiki> em artigo grande''' (sinalização) || colspan="3" | <code><nowiki>{{Esboço…}}</nowiki></code> num artigo com mais caracteres de prosa que o limite (padrão 5000, sem infocaixas, tabelas, refs e listas).
+|-
+| '''Imagem do Wikidata''' (sinalização) || colspan="3" | Infocaixa sem imagem quando o item do Wikidata tem imagem (P18), com o botão '''Inserir imagem'''. Algumas infocaixas já mostram a imagem do Wikidata sozinhas: confira na prévia.
+|}
+
+== O que nunca é alterado ==
+* Comentários (<code><nowiki><!-- … --></nowiki></code>), <code><nowiki><nowiki></nowiki></code>, <code><nowiki><pre></nowiki></code>, <code><nowiki><syntaxhighlight></nowiki></code>, <code><nowiki><math></nowiki></code>, <code><nowiki><score></nowiki></code> e afins.
+* URLs de arquivo (Wayback Machine, Arquivo.pt, archive.today…): ficam como foram capturadas.
+* Refs dentro de <code><nowiki><references>…</references></nowiki></code> (refs definidas na lista) não são renomeadas nem reordenadas.

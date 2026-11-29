@@ -1,0 +1,36 @@
+== AjustesPlus: ajustes de manutenção com um clique ==
+Olá a todos. Apresento o '''[[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]]''' (versão {{VERSÃO-AJUSTESPLUS}}), um script de usuário para quem arruma artigos.
+
+'''De onde veio.''' O [[Usuário:Dbastro/Ajustes.js|Ajustes.js]], de [[Usuário:Dbastro|Dbastro]] e [[Usuário:Luizdl|Luizdl]], provou como um botão de "ajustes automáticos" no editor poupa trabalho. O AjustesPlus parte dessa ideia, com os devidos créditos, e cobre o que o Ajustes.js não faz: fontes mortas e arquivamento, limpeza de URLs, estrutura das referências e sinalizações sobre a qualidade das fontes. Os dois convivem: o AjustesPlus não repete a tradução de citações nem a uniformização de datas do Ajustes.js.
+
+'''Nada é automático.''' Você clica em '''Ajustar''', ele muda só o texto da caixa de edição e mostra um painel com o antes e o depois de cada ajuste. Dá para desmarcar o que não quiser e reaplicar, ou desfazer tudo. Quem grava é você.
+
+'''O que ele ajusta'''
+* '''Fontes mortas''': procura a captura mais próxima da data de acesso no Wayback Machine e no [https://arquivo.pt Arquivo.pt] (consultado primeiro para sites .pt) e preenche ''arquivourl'', ''arquivodata'' e ''urlmorta''. Também arquiva preventivamente as fontes vivas e corrige ''urlmorta'' (yes, no, live e url-status viram sim e não).
+* '''URLs''': tira rastreadores (utm, fbclid, gclid, si=…), reduz ligações do Google Books, expande encurtadores e passa DOI, PMID, arXiv e afins para os parâmetros da citação.
+* '''Referências''':
+** Refs nuas viram citação completa pelo Citoid.
+** Refs idênticas viram uma só, com nome (''g1-1'', ''folha-3'').
+** [1][1] vira [1], sai o espaço antes de &lt;ref&gt; e [3][1] vira [1][3].
+** "folha.uol.com.br" no campo ''obra'' vira [[Folha de S.Paulo]].
+* '''Wikitexto''':
+** ligações redundantes, %-codificadas ou com caixa e acento errados;
+** sobreligação;
+** cabeçalhos;
+** interwikis locais;
+** categorias e parâmetros repetidos;
+** opções de imagem inválidas;
+** três ou mais marcas no topo em <code><nowiki>{{Múltiplos problemas}}</nowiki></code>.
+
+'''O que ele só sinaliza''' (sem mudar nada)
+* Fontes da [[Wikipédia:Fontes não confiáveis/Lista|lista de fontes não confiáveis]], lida ao vivo, com a ligação para cada discussão.
+* A Wikipédia e seus espelhos usados como fonte; conteúdo gerado por usuários, blogues, comunicados de imprensa, redes sociais e lojas.
+* '''Rastro de IA''': URLs com ''utm_source=chatgpt.com'', restos como ''oaicite'' e ''turn0search'', DOI que não existe ou é de outro trabalho, ISBN com dígito verificador errado.
+* Datas incoerentes, como acesso antes da publicação; <code><nowiki>{{Esboço}}</nowiki></code> em artigo grande; e infocaixa sem imagem quando o Wikidata tem uma, com botão para inserir.
+
+'''Instalação'''
+<syntaxhighlight lang="javascript" copy>
+importScript('Usuário:Hyperxzy/Scripts/AjustesPlus-loader.js')
+</syntaxhighlight>
+
+O código está no [https://github.com/eduardogott/AjustesPlus GitHub] (licença MIT), com testes para cada ajuste e um teste que confere que rodar duas vezes não muda mais nada. Sugestões de ajustes, relatos de falsos positivos e críticas são muito bem-vindos em [[Usuário Discussão:Hyperxzy/AjustesPlus]] ou aqui. ~~~~

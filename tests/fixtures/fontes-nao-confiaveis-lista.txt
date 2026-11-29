@@ -1,0 +1,790 @@
+{| class='wikitable sortable' style='font-size: 87%;'
+|+ Lista de fontes não confiáveis
+|-
+! Nome !! Área !! Dia de inclusão !! Domínio(s) associado(s) (em negrito: listado na [[WP:SBLD|SBL]])
+|-
+| <span id='{{anchorencode:Ache Tudo e Região}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Ache Tudo e Região|Ache Tudo e Região]]</span>
+| Geografia
+| 03/06/2023
+| <nowiki>achetudoeregiao.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Album of The Year}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Album of The Year|Album of The Year]]</span>
+| Música
+| 06/01/2021
+| <nowiki>albumoftheyear.org</nowiki>
+|-
+| <span id='{{anchorencode:Ancient Faces}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Ancient Faces|Ancient Faces]]</span>
+| Genealogia
+| 16/04/2021
+| <nowiki>ancientfaces.com</nowiki>
+|-
+| <span id='{{anchorencode:Ani Database (AniDB)}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Ani Database (AniDB)|Ani Database (AniDB)]]</span>
+| Animações e quadrinhos
+| 17/11/2020
+| <nowiki>anidb.net</nowiki>
+|-
+| <span id='{{anchorencode:Aventuras na História}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Aventuras na História|Aventuras na História]]</span>
+| História
+| 02/01/2022
+| <nowiki>aventurasnahistoria.uol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Avesdomundo}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Avesdomundo|Avesdomundo]]</span>
+| Biologia
+| 20/04/2025
+| <nowiki>avesdomundo.info</nowiki>
+|-
+| <span id='{{anchorencode:Big Cartoon DataBase}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Big Cartoon DataBase|Big Cartoon DataBase]]</span>
+| Animações e quadrinhos
+| 13/11/2019
+| <nowiki>bcdb.com</nowiki>
+|-
+| <span id='{{anchorencode:Biolib}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Biolib|Biolib]]</span>
+| Biologia
+| 25/12/2021
+| <nowiki>biolib.cz</nowiki>
+|-
+| <span id='{{anchorencode:Bisabuelos}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Bisabuelos|Bisabuelos]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>bisabuelos.com</nowiki>
+|-
+| <span id='{{anchorencode:Brands of the World}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Brands of the World|Brands of the World]]</span>
+| Outros
+| 18/12/2021
+| <nowiki>brandsoftheworld.com</nowiki>
+|-
+| <span id='{{anchorencode:Brasil 247}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Brasil 247|Brasil 247]]</span>
+| Sítios e blogues de notícias
+| 24/03/2022
+| <nowiki>brasil247.com</nowiki>
+|-
+| <span id='{{anchorencode:Brasil Escola}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Brasil Escola|Brasil Escola]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>brasilescola.uol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Brasil Paralelo}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Brasil Paralelo|Brasil Paralelo]]</span>
+| Sítios e blogues de notícias
+| 30/03/2022
+| <nowiki>brasilparalelo.com.br</nowiki>
+|-
+| <span id='{{anchorencode:British Board of Film Classification}}'>[[WP:Fontes confiáveis/Central de confiabilidade/British Board of Film Classification|British Board of Film Classification]]</span>
+| Entretenimento
+| 23/09/2021
+| <nowiki>bbfc.co.uk</nowiki>
+|-
+| <span id='{{anchorencode:Buscabiografias}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Buscabiografias|Buscabiografias]]</span>
+| Biografias
+| 04/08/2021
+| <nowiki>buscabiografias.com</nowiki>
+|-
+| <span id='{{anchorencode:Cagematch}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Cagematch|Cagematch]]</span>
+| Esportes
+| 22/01/2025
+| <nowiki>cagematch.net</nowiki>
+|-
+| <span id='{{anchorencode:Campeões do Futebol}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Campeões do Futebol|Campeões do Futebol]]</span>
+| Esportes
+| 13/03/2021
+| <nowiki>campeoesdofutebol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Chance de Gol}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Chance de Gol|Chance de Gol]]</span>
+| Esportes
+| 04/09/2020
+| <nowiki>chancedegol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:CineDica}}'>[[WP:Fontes confiáveis/Central de confiabilidade/CineDica|CineDica]]</span>
+| Entretenimento
+| 04/06/2021
+| <nowiki>cinedica.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Cineuropa}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Cineuropa|Cineuropa]]</span>
+| Entretenimento
+| 18/01/2021
+| <nowiki>cineuropa.org</nowiki>
+|-
+| <span id='{{anchorencode:Clube de Vídeo}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Clube de Vídeo|Clube de Vídeo]]</span>
+| Entretenimento
+| 15/02/2022
+| <nowiki>clubedevideo.pt</nowiki>
+|-
+| <span id='{{anchorencode:Clube do Hardware}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Clube do Hardware|Clube do Hardware]]</span>
+| Tecnologia
+| 23/04/2021
+| <nowiki>clubedohardware.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Clube Versão Brasileira}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Clube Versão Brasileira|Clube Versão Brasileira]]</span>
+| Entretenimento
+| 14/12/2020
+| <nowiki>dubla.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Coisas da Bola}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Coisas da Bola|Coisas da Bola]]</span>
+| Esportes
+| 05/03/2022
+| <nowiki>coisasdabola.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Cola da Web}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Cola da Web|Cola da Web]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>coladaweb.com</nowiki>
+|-
+| <span id='{{anchorencode:Comic Vine}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Comic Vine|Comic Vine]]</span>
+| Animações e quadrinhos
+| 25/09/2020
+| <nowiki>comicvine.gamespot.com</nowiki>
+|-
+| <span id='{{anchorencode:Criadores iD}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Criadores iD|Criadores iD]]</span>
+| Entretenimento
+| 06/02/2021
+| <nowiki>criadoresid.com</nowiki>
+|-
+| <span id='{{anchorencode:Cruzeiropédia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Cruzeiropédia|Cruzeiropédia]]</span>
+| Esportes
+| 18/09/2020
+| <nowiki>cruzeiropedia.org</nowiki>
+|-
+| <span id='{{anchorencode:Cybercook}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Cybercook|Cybercook]]</span>
+| Culinária
+| 23/01/2023
+| <nowiki>cybercook.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Diário do Centro do Mundo}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Diário do Centro do Mundo|Diário do Centro do Mundo]]</span>
+| Sítios e blogues de notícias
+| 30/03/2022
+| <nowiki>diariodocentrodomundo.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Dicionário Informal}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Dicionário Informal|Dicionário Informal]]</span>
+| Outros
+| 24/01/2023
+| <nowiki>dicionarioinformal.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Discogs}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Discogs|Discogs]]</span>
+| Música
+| 23/10/2019
+| <nowiki>discogs.com</nowiki>
+|-
+| <span id='{{anchorencode:Docsity}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Docsity|Docsity]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>docsity.com</nowiki>
+|-
+| <span id='{{anchorencode:Edital Concursos Brasil}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Edital Concursos Brasil|Edital Concursos Brasil]]</span>
+| Concursos públicos
+| 19/08/2023
+| <nowiki>editalconcursosbrasil.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Elenco Digital}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Elenco Digital|Elenco Digital]]</span>
+| Currículo
+| 18/01/2024
+| <nowiki>elencodigital.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Encartes Pop}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Encartes Pop|Encartes Pop]]</span>
+| Música
+| 18/07/2021
+| <nowiki>encartespop.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Encyclopaedia Metallum}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Encyclopaedia Metallum|Encyclopaedia Metallum]]</span>
+| Música
+| 26/11/2020
+| <nowiki>metal-archives.com</nowiki>
+|-
+| <span id='{{anchorencode:Escola Educação}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Escola Educação|Escola Educação]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>escolaeducacao.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Escola Kids}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Escola Kids|Escola Kids]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>escolakids.uol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Estudo Prático}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Estudo Prático|Estudo Prático]]</span>
+| Repositórios de trabalhos escolares
+| 30/03/2022
+| <nowiki>estudopratico.com.br</nowiki>
+|-
+| <span id='{{anchorencode:FabPedigree}}'>[[WP:Fontes confiáveis/Central de confiabilidade/FabPedigree|FabPedigree]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>fabpedigree.com</nowiki>
+|-
+| <span id='{{anchorencode:FamilySearch}}'>[[WP:Fontes confiáveis/Central de confiabilidade/FamilySearch|FamilySearch]]</span>
+| Genealogia
+| 06/07/2024
+| <nowiki>familysearch.org</nowiki>
+|-
+| <span id='{{anchorencode:Famous Birthdays}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Famous Birthdays|Famous Birthdays]]</span>
+| Biografias
+| 05/08/2021
+| <nowiki>famousbirthdays.com</nowiki>
+|-
+| <span id='{{anchorencode:Fandom (website)}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Fandom (website)|Fandom (website)]]</span>
+| Outros
+| 11/12/2023
+| <nowiki>fandom.com</nowiki>, <nowiki>wikia.com</nowiki>, <nowiki>wikia.org</nowiki>
+|-
+| <span id='{{anchorencode:Filmow}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Filmow|Filmow]]</span>
+| Entretenimento
+| 03/06/2021
+| <nowiki>filmow.com</nowiki>
+|-
+| <span id='{{anchorencode:filmSPOT}}'>[[WP:Fontes confiáveis/Central de confiabilidade/filmSPOT|filmSPOT]]</span>
+| Entretenimento
+| 15/02/2023
+| <nowiki>filmspot.pt</nowiki>
+|-
+| <span id='{{anchorencode:Find a Grave}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Find a Grave|Find a Grave]]</span>
+| História
+| 01/07/2024
+| <nowiki>findagrave.com</nowiki>
+|-
+| <span id='{{anchorencode:Flags of the World}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Flags of the World|Flags of the World]]</span>
+| Outros
+| 22/10/2021
+| <nowiki>crwflags.com</nowiki>
+|-
+| <span id='{{anchorencode:Flapédia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Flapédia|Flapédia]]</span>
+| Esportes
+| 25/12/2021
+| <nowiki>flamengo.com.br/flapedia</nowiki>
+|-
+| <span id='{{anchorencode:Fonte do Saber}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Fonte do Saber|Fonte do Saber]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>fontedosaber.com</nowiki>
+|-
+| <span id='{{anchorencode:Fortaleza Sempre}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Fortaleza Sempre|Fortaleza Sempre]]</span>
+| Esportes
+| 06/01/2021
+| <nowiki>fortalezasempre.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Fortaleza.NET}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Fortaleza.NET|Fortaleza.NET]]</span>
+| Esportes
+| 06/01/2021
+| <nowiki>fortaleza.net</nowiki>
+|-
+| <span id='{{anchorencode:Futebol Nacional}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Futebol Nacional|Futebol Nacional]]</span>
+| Esportes
+| 16/05/2021
+| <nowiki>futebolnacional.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Galo Digital}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Galo Digital|Galo Digital]]</span>
+| Esportes
+| 18/09/2020
+| <nowiki>galodigital.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Gamasutra}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Gamasutra|Gamasutra]]</span>
+| Jogos
+| 25/10/2020
+| <nowiki>gamedeveloper.com/blogs/</nowiki>
+|-
+| <span id='{{anchorencode:GameFAQs}}'>[[WP:Fontes confiáveis/Central de confiabilidade/GameFAQs|GameFAQs]]</span>
+| Jogos
+| 19/09/2020
+| <nowiki>gamefaqs.gamespot.com</nowiki>
+|-
+| <span id='{{anchorencode:GeneAll}}'>[[WP:Fontes confiáveis/Central de confiabilidade/GeneAll|GeneAll]]</span>
+| Genealogia
+| 02/10/2012
+| <nowiki>geneall.net</nowiki>
+|-
+| <span id='{{anchorencode:Genealogie Online}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Genealogie Online|Genealogie Online]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>genealogieonline.nl</nowiki>
+|-
+| <span id='{{anchorencode:Généalogie Québec}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Généalogie Québec|Généalogie Québec]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>genealogie.quebec</nowiki>
+|-
+| <span id='{{anchorencode:Genealogy.eu}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Genealogy.eu|Genealogy.eu]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>genealogy.euweb.cz</nowiki>
+|-
+| <span id='{{anchorencode:Geneanet}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Geneanet|Geneanet]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>geneanet.org</nowiki>
+|-
+| <span id='{{anchorencode:Geneee}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Geneee|Geneee]]</span>
+| Genealogia
+| 16/04/2021
+| <nowiki>geneee.org</nowiki>
+|-
+| <span id='{{anchorencode:Genius (website)}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Genius (website)|Genius (website)]]</span>
+| Música
+| 18/04/2020
+| <nowiki>genius.com</nowiki>
+|-
+| <span id='{{anchorencode:Giant Bomb}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Giant Bomb|Giant Bomb]]</span>
+| Jogos
+| 25/09/2020
+| '''<nowiki>giantbomb.com</nowiki>'''
+|-
+| <span id='{{anchorencode:GolAberto}}'>[[WP:Fontes confiáveis/Central de confiabilidade/GolAberto|GolAberto]]</span>
+| Esportes
+| 26/01/2022
+| <nowiki>golaberto.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Grand Comics Database}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Grand Comics Database|Grand Comics Database]]</span>
+| Animações e quadrinhos
+| 24/09/2020
+| <nowiki>comics.org</nowiki>
+|-
+| <span id='{{anchorencode:Gremiopédia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Gremiopédia|Gremiopédia]]</span>
+| Esportes
+| 25/10/2020
+| <nowiki>gremiopedia.com</nowiki>
+|-
+| <span id='{{anchorencode:Guia dos Quadrinhos}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Guia dos Quadrinhos|Guia dos Quadrinhos]]</span>
+| Animações e quadrinhos
+| 17/09/2020
+| <nowiki>guiadosquadrinhos.com</nowiki>
+|-
+| <span id='{{anchorencode:Hexus}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Hexus|Hexus]]</span>
+| Tecnologia
+| 23/04/2021
+| <nowiki>hexus.net</nowiki>
+|-
+| <span id='{{anchorencode:History Files}}'>[[WP:Fontes confiáveis/Central de confiabilidade/History Files|History Files]]</span>
+| História
+| 27/04/2021
+| <nowiki>historyfiles.co.uk</nowiki>
+|-
+| <span id='{{anchorencode:Hold On Angola}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Hold On Angola|Hold On Angola]]</span>
+| Entretenimento
+| 24/04/2024
+| <nowiki>holdonangola.com</nowiki>
+|-
+| <span id='{{anchorencode:IGN}}'>[[WP:Fontes confiáveis/Central de confiabilidade/IGN|IGN]]</span>
+| Jogos
+| 06/10/2020
+| <nowiki>ign.com/wikis/</nowiki>
+|-
+| <span id='{{anchorencode:Iguaria}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Iguaria|Iguaria]]</span>
+| Culinária
+| 24/01/2023
+| <nowiki>iguaria.com</nowiki>
+|-
+| <span id='{{anchorencode:IMDb}}'>[[WP:Fontes confiáveis/Central de confiabilidade/IMDb|IMDb]]</span>
+| Entretenimento
+| 02/10/2012
+| <nowiki>imdb.com</nowiki>
+|-
+| <span id='{{anchorencode:InfoEscola}}'>[[WP:Fontes confiáveis/Central de confiabilidade/InfoEscola|InfoEscola]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>infoescola.com</nowiki>
+|-
+| <span id='{{anchorencode:InterFilmes.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/InterFilmes.com|InterFilmes.com]]</span>
+| Entretenimento
+| 28/11/2018
+| <nowiki>interfilmes.com</nowiki>
+|-
+| <span id='{{anchorencode:Internet Adult Film Database}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Internet Adult Film Database|Internet Adult Film Database]]</span>
+| Entretenimento
+| 11/10/2022
+| <nowiki>iafd.com</nowiki>
+|-
+| <span id='{{anchorencode:Jornal da Cidade Online}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Jornal da Cidade Online|Jornal da Cidade Online]]</span>
+| Sítios e blogues de notícias
+| 24/01/2023
+| <nowiki>jornaldacidadeonline.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Jovem Pan}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Jovem Pan|Jovem Pan]]</span>
+| Sítios e blogues de notícias
+| 25/03/2022
+| <nowiki>jovempan.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Klick Educação}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Klick Educação|Klick Educação]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>klickeducacao.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Last.fm}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Last.fm|Last.fm]]</span>
+| Música
+| 11/02/2023
+| <nowiki>last.fm</nowiki>, <nowiki>lastfm.pt</nowiki>, <nowiki>lastfm.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Legado da Marvel}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Legado da Marvel|Legado da Marvel]]</span>
+| Animações e quadrinhos
+| 15/08/2021
+| <nowiki>legadodamarvel.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Letras.mus.br}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Letras.mus.br|Letras.mus.br]]</span>
+| Música
+| 22/08/2021
+| <nowiki>letras.mus.br</nowiki>
+|-
+| <span id='{{anchorencode:Letterboxd}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Letterboxd|Letterboxd]]</span>
+| Entretenimento
+| 29/12/2023
+| <nowiki>letterboxd.com</nowiki>
+|-
+| <span id='{{anchorencode:Liquipedia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Liquipedia|Liquipedia]]</span>
+| Jogos
+| 09/02/2021
+| <nowiki>liquipedia.net</nowiki>
+|-
+| <span id='{{anchorencode:Lulu.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Lulu.com|Lulu.com]]</span>
+| Outros
+| 21/10/2022
+| <nowiki>lulu.com</nowiki>
+|-
+| <span id='{{anchorencode:MBI}}'>[[WP:Fontes confiáveis/Central de confiabilidade/MBI|MBI]]</span>
+| Outros
+| 05/11/2021
+| <nowiki>mbi.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Metal Kingdom}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Metal Kingdom|Metal Kingdom]]</span>
+| Música
+| 28/04/2021
+| <nowiki>metalkingdom.net</nowiki>
+|-
+| <span id='{{anchorencode:Metal Music Archives}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Metal Music Archives|Metal Music Archives]]</span>
+| Música
+| 26/08/2020
+| <nowiki>metalmusicarchives.com</nowiki>
+|-
+| <span id='{{anchorencode:Metal Storm}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Metal Storm|Metal Storm]]</span>
+| Música
+| 29/04/2021
+| <nowiki>metalstorm.net</nowiki>
+|-
+| <span id='{{anchorencode:Metal Underground}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Metal Underground|Metal Underground]]</span>
+| Música
+| 27/04/2021
+| <nowiki>metalunderground.com</nowiki>
+|-
+| <span id='{{anchorencode:Metaleros}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Metaleros|Metaleros]]</span>
+| Música
+| 29/04/2021
+| <nowiki>metaleros.com</nowiki>
+|-
+| <span id='{{anchorencode:MobyGames}}'>[[WP:Fontes confiáveis/Central de confiabilidade/MobyGames|MobyGames]]</span>
+| Jogos
+| 09/10/2020
+| <nowiki>mobygames.com</nowiki>
+|-
+| <span id='{{anchorencode:Monografias.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Monografias.com|Monografias.com]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>monografias.com</nowiki>
+|-
+| <span id='{{anchorencode:Mundo Educação}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Mundo Educação|Mundo Educação]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>mundoeducacao.uol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:MundoEcologia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/MundoEcologia|MundoEcologia]]</span>
+| Biologia
+| 17/09/2022
+| <nowiki>mundoecologia.com.br</nowiki>
+|-
+| <span id='{{anchorencode:MusicBrainz}}'>[[WP:Fontes confiáveis/Central de confiabilidade/MusicBrainz|MusicBrainz]]</span>
+| Música
+| 19/11/2019
+| <nowiki>musicbrainz.org</nowiki>
+|-
+| <span id='{{anchorencode:MyAnimeList}}'>[[WP:Fontes confiáveis/Central de confiabilidade/MyAnimeList|MyAnimeList]]</span>
+| Animações e quadrinhos
+| 20/11/2019
+| <nowiki>myanimelist.net</nowiki>
+|-
+| <span id='{{anchorencode:Myheritage}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Myheritage|Myheritage]]</span>
+| Genealogia
+| 16/04/2021
+| <nowiki>myheritage.com.br</nowiki>, <nowiki>myheritage.com</nowiki>
+|-
+| <span id='{{anchorencode:N1 Entreter}}'>[[WP:Fontes confiáveis/Central de confiabilidade/N1 Entreter|N1 Entreter]]</span>
+| Entretenimento
+| 27/01/2023
+| <nowiki>n1entreter.com.br</nowiki>
+|-
+| <span id='{{anchorencode:NETVASCO}}'>[[WP:Fontes confiáveis/Central de confiabilidade/NETVASCO|NETVASCO]]</span>
+| Esportes
+| 28/11/2021
+| <nowiki>netvasco.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Notícias Viriato}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Notícias Viriato|Notícias Viriato]]</span>
+| Sítios e blogues de notícias
+| 10/12/2022
+| <nowiki>noticiasviriato.pt</nowiki>
+|-
+| <span id='{{anchorencode:O Cafezinho}}'>[[WP:Fontes confiáveis/Central de confiabilidade/O Cafezinho|O Cafezinho]]</span>
+| Sítios e blogues de notícias
+| 03/10/2024
+| <nowiki>ocafezinho.com</nowiki>
+|-
+| <span id='{{anchorencode:O Curioso do Futebol}}'>[[WP:Fontes confiáveis/Central de confiabilidade/O Curioso do Futebol|O Curioso do Futebol]]</span>
+| Esportes
+| 21/12/2021
+| <nowiki>ocuriosodofutebol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Observatório dos Famosos}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Observatório dos Famosos|Observatório dos Famosos]]</span>
+| Entretenimento
+| 29/07/2023
+| <nowiki>observatoriodosfamosos.uol.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Ônibus Brasil}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Ônibus Brasil|Ônibus Brasil]]</span>
+| Transporte
+| 22/08/2021
+| <nowiki>onibusbrasil.com</nowiki>
+|-
+| <span id='{{anchorencode:Organizadas Brasil}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Organizadas Brasil|Organizadas Brasil]]</span>
+| Esportes
+| 24/02/2022
+| <nowiki>organizadasbrasil.com</nowiki>
+|-
+| <span id='{{anchorencode:Overmundo}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Overmundo|Overmundo]]</span>
+| Cultura
+| 14/03/2023
+| <nowiki>overmundo.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Página do Kika}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Página do Kika|Página do Kika]]</span>
+| Sítios e blogues de notícias
+| 16/05/2022
+| <nowiki>brunazo.eng.br</nowiki>, <nowiki>votoseguro.org</nowiki>
+|-
+| <span id='{{anchorencode:Passei Web}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Passei Web|Passei Web]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>passeiweb.com</nowiki>
+|-
+| <span id='{{anchorencode:PeoplePill}}'>[[WP:Fontes confiáveis/Central de confiabilidade/PeoplePill|PeoplePill]]</span>
+| Outros
+| 13/11/2021
+| <nowiki>peoplepill.com</nowiki>
+|-
+| <span id='{{anchorencode:PhotoAves}}'>[[WP:Fontes confiáveis/Central de confiabilidade/PhotoAves|PhotoAves]]</span>
+| Biologia
+| 21/02/2023
+| <nowiki>photoaves.com</nowiki>
+|-
+| <span id='{{anchorencode:Plataforma Lattes}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Plataforma Lattes|Plataforma Lattes]]</span>
+| Currículo
+| 09/07/2009
+| <nowiki>lattes.cnpq.br</nowiki>
+|-
+| <span id='{{anchorencode:Portal BSD}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Portal BSD|Portal BSD]]</span>
+| Rádio e televisão
+| 05/02/2026
+| <nowiki>portalbsd.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Portal São Francisco}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Portal São Francisco|Portal São Francisco]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>portalsaofrancisco.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Portallos}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Portallos|Portallos]]</span>
+| Entretenimento
+| 17/09/2020
+| <nowiki>portallos.com.br</nowiki>
+|-
+| <span id='{{anchorencode:PrePara Enem}}'>[[WP:Fontes confiáveis/Central de confiabilidade/PrePara Enem|PrePara Enem]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>preparaenem.com</nowiki>
+|-
+| <span id='{{anchorencode:Rate Your Music}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Rate Your Music|Rate Your Music]]</span>
+| Música
+| 19/11/2019
+| <nowiki>rateyourmusic.com</nowiki>
+|-
+| <span id='{{anchorencode:Rec.Sport.Soccer Statistics Foundation}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Rec.Sport.Soccer Statistics Foundation|Rec.Sport.Soccer Statistics Foundation]]</span>
+| Esportes
+| 10/06/2021
+| <nowiki>rsssfbrasil.com</nowiki>, <nowiki>rsssf.com</nowiki>, <nowiki>rsssf.org</nowiki>
+|-
+| <span id='{{anchorencode:Rede Zerozero}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Rede Zerozero|Rede Zerozero]]</span>
+| Esportes
+| 24/05/2025
+| <nowiki>zerozero.pt</nowiki>, <nowiki>ogol.com.br</nowiki>, <nowiki>ceroacero.es</nowiki>, <nowiki>playmakerstats.com</nowiki>, <nowiki>calciozz.it</nowiki>
+|-
+| <span id='{{anchorencode:Revista Oeste}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Revista Oeste|Revista Oeste]]</span>
+| Sítios e blogues de notícias
+| 14/12/2024
+| <nowiki>revistaoeste.com</nowiki>
+|-
+| <span id='{{anchorencode:Rodovid}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Rodovid|Rodovid]]</span>
+| Genealogia
+| 26/12/2021
+| <nowiki>rodovid.org</nowiki>
+|-
+| <span id='{{anchorencode:RootsWeb}}'>[[WP:Fontes confiáveis/Central de confiabilidade/RootsWeb|RootsWeb]]</span>
+| Genealogia
+| 14/04/2021
+| <nowiki>freepages.genealogy.rootsweb.ancestry.com</nowiki>, <nowiki>rootsweb.com</nowiki>
+|-
+| <span id='{{anchorencode:Royal Ark}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Royal Ark|Royal Ark]]</span>
+| Genealogia
+| 20/04/2021
+| <nowiki>royalark.net</nowiki>
+|-
+| <span id='{{anchorencode:Sensagent}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Sensagent|Sensagent]]</span>
+| Outros
+| 30/03/2022
+| <nowiki>dicionario.sensagent.com</nowiki>
+|-
+| <span id='{{anchorencode:Silent Era}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Silent Era|Silent Era]]</span>
+| Entretenimento
+| 10/04/2022
+| <nowiki>silentera.com</nowiki>
+|-
+| <span id='{{anchorencode:Sonho e Negócios}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Sonho e Negócios|Sonho e Negócios]]</span>
+| Entretenimento
+| 15/03/2026
+| <nowiki>sonhoenegocios.com.br</nowiki>, <nowiki>sonhoenegocios.com</nowiki>
+|-
+| <span id='{{anchorencode:Spazio Rock}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Spazio Rock|Spazio Rock]]</span>
+| Música
+| 29/04/2021
+| <nowiki>spaziorock.it</nowiki>
+|-
+| <span id='{{anchorencode:Studybay}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Studybay|Studybay]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>mystudybay.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Sua Pesquisa}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Sua Pesquisa|Sua Pesquisa]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>suapesquisa.com</nowiki>
+|-
+| <span id='{{anchorencode:Tá na Mesa}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Tá na Mesa|Tá na Mesa]]</span>
+| Culinária
+| 23/01/2023
+| <nowiki>tanamesa.com</nowiki>
+|-
+| <span id='{{anchorencode:Táxeus}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Táxeus|Táxeus]]</span>
+| Biologia
+| 21/07/2021
+| <nowiki>taxeus.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Terra Brasil Notícias}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Terra Brasil Notícias|Terra Brasil Notícias]]</span>
+| Sítios e blogues de notícias
+| 23/12/2023
+| <nowiki>terrabrasilnoticias.com</nowiki>
+|-
+| <span id='{{anchorencode:The Movie Database}}'>[[WP:Fontes confiáveis/Central de confiabilidade/The Movie Database|The Movie Database]]</span>
+| Entretenimento
+| 24/12/2021
+| <nowiki>themoviedb.org</nowiki>
+|-
+| <span id='{{anchorencode:Toda Matéria}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Toda Matéria|Toda Matéria]]</span>
+| Repositórios de trabalhos escolares
+| 29/04/2023
+| <nowiki>todamateria.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Torcedores.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Torcedores.com|Torcedores.com]]</span>
+| Esportes
+| 24/01/2022
+| <nowiki>torcedores.com</nowiki>
+|-
+| <span id='{{anchorencode:Trabalhos Feitos}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Trabalhos Feitos|Trabalhos Feitos]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>trabalhosfeitos.com</nowiki>
+|-
+| <span id='{{anchorencode:TrabalhosGratuitos.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/TrabalhosGratuitos.com|TrabalhosGratuitos.com]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>trabalhosgratuitos.com</nowiki>
+|-
+| <span id='{{anchorencode:Transfermarkt}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Transfermarkt|Transfermarkt]]</span>
+| Esportes
+| 06/01/2021
+| <nowiki>transfermarkt.com.br</nowiki>, <nowiki>transfermarkt.pt</nowiki>, <nowiki>transfermarkt.com</nowiki>
+|-
+| <span id='{{anchorencode:Tudo Gostoso}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Tudo Gostoso|Tudo Gostoso]]</span>
+| Culinária
+| 23/01/2023
+| <nowiki>tudogostoso.com.br</nowiki>
+|-
+| <span id='{{anchorencode:TV Foco}}'>[[WP:Fontes confiáveis/Central de confiabilidade/TV Foco|TV Foco]]</span>
+| Rádio e televisão
+| 28/08/2021
+| <nowiki>otvfoco.com.br</nowiki>
+|-
+| <span id='{{anchorencode:TV Tropes}}'>[[WP:Fontes confiáveis/Central de confiabilidade/TV Tropes|TV Tropes]]</span>
+| Rádio e televisão
+| 24/12/2021
+| <nowiki>tvtropes.org</nowiki>
+|-
+| <span id='{{anchorencode:TV.com}}'>[[WP:Fontes confiáveis/Central de confiabilidade/TV.com|TV.com]]</span>
+| Rádio e televisão
+| 08/10/2020
+| <nowiki>tv.com</nowiki>
+|-
+| <span id='{{anchorencode:TVmaze}}'>[[WP:Fontes confiáveis/Central de confiabilidade/TVmaze|TVmaze]]</span>
+| Rádio e televisão
+| 24/12/2021
+| <nowiki>tvmaze.com</nowiki>
+|-
+| <span id='{{anchorencode:Urban Dictionary}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Urban Dictionary|Urban Dictionary]]</span>
+| Outros
+| 05/11/2022
+| <nowiki>urbandictionary.com</nowiki>
+|-
+| <span id='{{anchorencode:Usina de Letras}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Usina de Letras|Usina de Letras]]</span>
+| Literatura
+| 16/05/2022
+| <nowiki>usinadeletras.com.br</nowiki>
+|-
+| <span id='{{anchorencode:Vagalume (site)}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Vagalume (site)|Vagalume (site)]]</span>
+| Música
+| 09/10/2022
+| <nowiki>vagalume.com.br</nowiki>
+|-
+| <span id='{{anchorencode:VGMdb}}'>[[WP:Fontes confiáveis/Central de confiabilidade/VGMdb|VGMdb]]</span>
+| Música
+| 29/08/2020
+| <nowiki>vgmdb.net</nowiki>
+|-
+| <span id='{{anchorencode:Wattpad}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Wattpad|Wattpad]]</span>
+| Entretenimento
+| 14/01/2024
+| <nowiki>wattpad.com</nowiki>
+|-
+| <span id='{{anchorencode:WeRelate}}'>[[WP:Fontes confiáveis/Central de confiabilidade/WeRelate|WeRelate]]</span>
+| Genealogia
+| 16/04/2021
+| <nowiki>werelate.org</nowiki>
+|-
+| <span id='{{anchorencode:Whiplash.net}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Whiplash.net|Whiplash.net]]</span>
+| Música
+| 05/04/2015
+| <nowiki>whiplash.net</nowiki>
+|-
+| <span id='{{anchorencode:WikiAves}}'>[[WP:Fontes confiáveis/Central de confiabilidade/WikiAves|WikiAves]]</span>
+| Biologia
+| 16/07/2021
+| <nowiki>wikiaves.com.br</nowiki>, <nowiki>wikiaves.com</nowiki>
+|-
+| <span id='{{anchorencode:Wikipédia}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Wikipédia|Wikipédia]]</span>
+| Outros
+| 02/09/2020
+| <nowiki>wikipedia.org</nowiki>
+|-
+| <span id='{{anchorencode:WikiTree}}'>[[WP:Fontes confiáveis/Central de confiabilidade/WikiTree|WikiTree]]</span>
+| Genealogia
+| 01/07/2024
+| <nowiki>wikitree.com</nowiki>
+|-
+| <span id='{{anchorencode:Willdubguru}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Willdubguru|Willdubguru]]</span>
+| Entretenimento
+| 09/10/2020
+| <nowiki>non-disneyinternationaldubbingcredits.com</nowiki>
+|-
+| <span id='{{anchorencode:Worldfootball.net}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Worldfootball.net|Worldfootball.net]]</span>
+| Esportes
+| 23/03/2021
+| <nowiki>worldfootball.net</nowiki>
+|-
+| <span id='{{anchorencode:Zé Moleza}}'>[[WP:Fontes confiáveis/Central de confiabilidade/Zé Moleza|Zé Moleza]]</span>
+| Repositórios de trabalhos escolares
+| 17/04/2021
+| <nowiki>zemoleza.com.br</nowiki>
+|}

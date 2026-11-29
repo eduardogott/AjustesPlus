@@ -1,0 +1,33 @@
+{{Sem notas|data=março de 2019}}
+{{Wikificação|data=abril de 2020}}
+{{Revisão|data=maio de 2021}}
+{{Info/Município do Brasil
+| nome = Vila Exemplo
+| imagem =
+| estado = [[Minas_Gerais|Minas Gerais]]
+| população = 12 345
+| população_ref = <ref name="ibge">{{citar web |url=https://www.ibge.gov.br/cidades/x?utm_source=newsletter&utm_campaign=censo |título=Censo 2022 |obra=www.ibge.gov.br |acessodata=10 de agosto de 2023}}</ref>
+| estado = [[Minas_Gerais|Minas Gerais]]
+}}
+'''Vila Exemplo''' é um [[município]] do estado de [[Minas Gerais|Minas Gerais]], no [[Brasil]]. Fundada em 1850 por [[tropeiros|tropeiro]]s, a [[Vila Exemplo]] tem cerca de 12 mil habitantes <ref name="ibge" /><ref name="ibge" />.
+
+A cidade fica a 200 km de [[Belo_Horizonte]] <ref>https://g1.globo.com/mg/minas-gerais/noticia/2020/01/01/exemplo.ghtml?fbclid=IwAR0abc</ref> e a [[Brasil]] tem outras cidades com o mesmo nome.<ref>{{citar web|url=https://www.wikiwand.com/pt/Vila_Exemplo|título=Vila Exemplo}}</ref>
+
+== '''História:''' ==
+Os primeiros registros<ref>{{citar livro |último=Silva |primeiro=João |título=História de Minas |editora=Itatiaia |ano=1980 |isbn=978-85-319-0001-4}}</ref> datam de 1850.<ref name="h2">{{citar web |url=http://antigo.exemplo.com.br/historia |título=História |acessodata=1 de maio de 2012 |urlmorta=yes}}</ref><ref name="ibge"/>
+A [[igreja matriz]] foi construída em 1890<ref>{{citar web|url=https://bit.ly/3abcde|título=Igreja}}</ref> e reformada em 1950 [[Ficheiro:Igreja.jpg|thumb|thumb|250 px|Igreja matriz]].
+
+<!-- Não alterar: [[Brasil|Brasil]] https://x.com/?utm_source=a -->
+
+== Geografia ==
+O [[Rio Exemplo]] corta o município.<ref>[https://books.google.com.br/books?id=AbC123xyz&pg=PA42&dq=rio+exemplo&hl=pt-BR&sa=X&ved=0ahUKE#v=onepage&q=rio&f=false Livro sobre rios]</ref>
+
+== Referências ==
+== Referências ==
+{{Referências}}
+
+{{Esboço-município-MG}}
+[[Categoria:Municípios de Minas Gerais]]
+[[Categoria:Municípios de Minas Gerais]]
+[[en:Vila Exemplo]]
+[[es:Vila Exemplo]]

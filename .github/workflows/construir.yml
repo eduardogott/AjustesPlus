@@ -1,0 +1,145 @@
+# Verifica o código e gera, a partir de src/:
+# - wiki/ — os arquivos prontos para a wiki (sem comentários, com o cabeçalho
+#   @target e as ligações entre arquivos), a documentação, o histórico de versões,
+#   a lista de ajustes e a apresentação, publicados em Usuário:Hyperxzy/AjustesPlus
+#   e subpáginas;
+# - dist/AjustesPlus-console.js — o pacote único para colar no console.
+# Os testes do verificador de ligações (servicos/verificador, Python) rodam junto.
+# Em pull requests, só verifica e gera (os arquivos ficam na aba Actions).
+# Os testes (npm test) rodam antes de gerar; se falharem, nada é gravado nem publicado.
+# No main, grava wiki/ e dist/ num único commit do robô. A publicação na wiki é
+# opcional: roda num trabalho separado, no ambiente "wiki" (que pode exigir
+# aprovação), só quando a variável do repositório PUBLICAR_NA_WIKI vale "sim" ou
+# pelo "Run workflow" com "Publicar na wiki" marcado, com a senha de robô dos
+# segredos WIKI_BOT_USER e WIKI_BOT_PASSWORD (sem eles, a publicação é pulada).
+# Em tags v* (ex.: v1.0.0), anexa os arquivos à versão no GitHub.
+name: Construir
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'src/**'
+      - 'ferramentas/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'CHANGELOG.md'
+      - 'docs/*.wiki'
+      - 'servicos/**'
+      - '.github/workflows/construir.yml'
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: 'Publicar na wiki'
+        type: boolean
+        default: false
+      simular:
+        description: 'Só simular (mostra o que mudaria, sem editar)'
+        type: boolean
+        default: false
+      forcar_doc:
+        description: 'Substituir a documentação mesmo se editada na wiki'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: construir-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Verificar, testar e gerar
+        run: npm run construir
+
+      - name: Testar o verificador de ligações (Python)
+        run: npm run test:servico
+
+      - name: Disponibilizar para download (aba Actions)
+        uses: actions/upload-artifact@v4
+        with:
+          name: AjustesPlus
+          path: |
+            wiki/
+            dist/
+
+      # Só no main: grava os arquivos gerados, se mudaram, num único commit
+      - name: Commitar wiki/ e dist/
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wiki/ dist/
+          if git diff --cached --quiet; then
+            echo "Arquivos gerados sem alterações."
+          else
+            git commit -m "Atualiza os arquivos gerados [skip ci]"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Compactar para a versão
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: cd wiki && zip -r ../AjustesPlus-wiki.zip .
+
+      - name: Anexar à versão
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            AjustesPlus-wiki.zip
+            dist/AjustesPlus-console.js
+          generate_release_notes: true
+
+  # Publicação num trabalho separado, no ambiente "wiki": com revisores obrigatórios
+  # configurados em Settings › Environments › wiki, cada publicação espera aprovação.
+  # Só roda se a construção (com os testes) passou e se foi pedida: variável
+  # PUBLICAR_NA_WIKI = "sim" (a cada push no main) ou "Run workflow" com "Publicar na wiki".
+  publicar:
+    needs: construir
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'push' && vars.PUBLICAR_NA_WIKI == 'sim') ||
+       (github.event_name == 'workflow_dispatch' && inputs.publicar))
+    runs-on: ubuntu-latest
+    environment: wiki
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Baixar os arquivos gerados
+        uses: actions/download-artifact@v4
+        with:
+          name: AjustesPlus
+
+      - name: Publicar na wiki
+        env:
+          WIKI_BOT_USER: ${{ secrets.WIKI_BOT_USER }}
+          WIKI_BOT_PASSWORD: ${{ secrets.WIKI_BOT_PASSWORD }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.simular }}
+          FORCE_DOC: ${{ github.event_name == 'workflow_dispatch' && inputs.forcar_doc }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          versao=$(cat wiki/AjustesPlus-Versao.wiki)
+          titulo=$(printf '%s' "$COMMIT_MSG" | head -n1 | cut -c1-150)
+          export WIKI_SUMMARY="Atualização do AjustesPlus $versao (GitHub ${GITHUB_SHA::7}${titulo:+: $titulo})"
+          node ferramentas/publicar-wiki.js

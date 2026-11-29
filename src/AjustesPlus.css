@@ -1,0 +1,124 @@
+/* AjustesPlus — estilo do painel e das preferências */
+
+.ap-dialogo {
+	font-size: 0.875rem;
+}
+
+.ap-dialogo .ui-dialog-content {
+	line-height: 1.5;
+}
+
+.ap-painel h3,
+.ap-prefs legend {
+	font-size: 1em;
+	font-weight: bold;
+	margin: 0.8em 0 0.3em;
+	padding: 0;
+	border: 0;
+}
+
+.ap-sumario {
+	margin: 0 0 0.5em;
+}
+
+.ap-progresso {
+	font-style: italic;
+	color: var( --color-subtle, #54595d );
+}
+
+.ap-progresso::before {
+	content: '⏳ ';
+	font-style: normal;
+}
+
+.ap-ajustes,
+.ap-sinais,
+.ap-avisos {
+	margin: 0 0 0 1.2em;
+	padding: 0;
+}
+
+.ap-ajustes > li,
+.ap-sinais > li,
+.ap-avisos > li {
+	margin: 0.25em 0;
+}
+
+.ap-detalhes {
+	margin: 0.3em 0 0.6em 1.5em;
+	font-size: 0.92em;
+	word-break: break-word;
+}
+
+.ap-detalhes del {
+	color: var( --color-destructive, #bf3c2c );
+	background: var( --background-color-destructive-subtle, #ffe9e5 );
+	text-decoration: line-through;
+}
+
+.ap-detalhes ins {
+	color: var( --color-success, #177860 );
+	background: var( --background-color-success-subtle, #dff2eb );
+	text-decoration: none;
+}
+
+.ap-detalhe,
+.ap-n,
+.ap-tipo {
+	color: var( --color-subtle, #54595d );
+}
+
+.ap-etiqueta {
+	display: inline-block;
+	padding: 0 0.4em;
+	border-radius: 2px;
+	background: var( --background-color-warning-subtle, #fdf2d5 );
+	color: var( --color-base, #202122 );
+	font-size: 0.9em;
+}
+
+.ap-avisos .ap-etiqueta {
+	background: var( --background-color-neutral, #eaecf0 );
+}
+
+.ap-ir,
+.ap-ver,
+.ap-acao {
+	font-size: 0.85em;
+	padding: 0 0.5em;
+	margin-left: 0.3em;
+	cursor: pointer;
+}
+
+.ap-nota,
+.ap-creditos {
+	margin-top: 1em;
+	font-size: 0.9em;
+	color: var( --color-subtle, #54595d );
+}
+
+.ap-prefs fieldset {
+	margin: 0 0 0.8em;
+	padding: 0.4em 0.8em;
+	border: 1px solid var( --border-color-subtle, #c8ccd1 );
+}
+
+.ap-pref {
+	display: block;
+	margin: 0.35em 0;
+}
+
+.ap-pref small {
+	margin-left: 1.6em;
+	color: var( --color-subtle, #54595d );
+}
+
+.ap-largo {
+	width: 100%;
+	max-width: 30em;
+	box-sizing: border-box;
+}
+
+#ap-ajustar {
+	margin-left: 0.4em;
+}

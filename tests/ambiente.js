@@ -41,6 +41,8 @@ function motor( rede ) {
 	const caixa = { console, setTimeout, clearTimeout, Promise, URL };
 
 	caixa.window = caixa;
+	// Nos testes, o verificador só entra quando o teste o liga
+	caixa.ajustesplusConfig = { verificador: '' };
 	caixa.ajustesplus = { rede: Object.assign( redePadrao(), rede || {} ) };
 	vm.createContext( caixa );
 	ARQUIVOS.js.filter( ( f ) => f !== 'AjustesPlus-interface.js' ).forEach( ( f ) => {

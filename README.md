@@ -4,7 +4,7 @@
 
 Inspirado no **[Ajustes.js](https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Dbastro/Ajustes.js), de [Dbastro](https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Dbastro) e [Luizdl](https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Luizdl)**. Veja [CREDITOS.md](CREDITOS.md).
 
-- **Versão:** 0.1.0 ([histórico](CHANGELOG.md))
+- **Versão:** 0.1.1 ([histórico](CHANGELOG.md))
 - **Estado:** beta
 - **Documentação na wiki:** [Usuário:Hyperxzy/AjustesPlus](https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Hyperxzy/AjustesPlus) (gerada de [docs/documentacao.wiki](docs/documentacao.wiki))
 - **Lista dos ajustes, com exemplos:** [docs/ajustes.wiki](docs/ajustes.wiki)
@@ -50,7 +50,7 @@ O navegador tem dois limites:
 - Por causa do CORS, ele não consegue saber se uma ligação de outro site responde nem para onde um encurtador leva.
 - A política de segurança (CSP) da pt.wikipedia só deixa os scripts falarem com alguns sites. O archive.org, o Wikidata, o doi.org e o Toolforge estão entre eles; o Arquivo.pt, o Crossref e o pedido de captura do Internet Archive não.
 
-O [verificador](servicos/verificador) é um serviço pequeno, em Python e sem dependências, para rodar no Toolforge. Com o endereço dele nas preferências:
+O [verificador](servicos/verificador) é um serviço pequeno, em Python e sem dependências, para rodar no Toolforge. Ele está em https://ajustesplus-ptwiki.toolforge.org e vem configurado por padrão (para desligar, apague o endereço nas preferências). Com ele:
 
 - "Corrigir urlmorta" também troca sim ↔ não conforme a ligação responde;
 - os encurtadores são expandidos;

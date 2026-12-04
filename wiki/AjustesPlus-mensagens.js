@@ -211,7 +211,7 @@ window.ajustesplusMensagens = {
 	'pref-limite-consultas': 'Máximo de consultas externas por execução',
 	'pref-dias-captura': 'Arquivo preventivo: aceitar capturas até (dias da data de acesso)',
 	'pref-verificador': 'Verificador de ligações (opcional)',
-	'pref-verificador-desc': 'Endereço do serviço do AjustesPlus no Toolforge. Ele confere se as ligações respondem, expande encurtadores e consulta o Arquivo.pt, o Crossref e o pedido de captura do Internet Archive, que a política de segurança da Wikipédia não deixa o navegador acessar. Sem ele, o resto funciona. Ver [[Usuário:Hyperxzy/AjustesPlus#Verificador|a documentação]].',
+	'pref-verificador-desc': 'Endereço do serviço do AjustesPlus no Toolforge. Ele confere se as ligações respondem, expande encurtadores e consulta o Arquivo.pt, o Crossref e o pedido de captura do Internet Archive, que a política de segurança da Wikipédia não deixa o navegador acessar. O padrão é o do projeto (ajustesplus-ptwiki); deixe vazio para não usar. Sem ele, o resto funciona. Ver [[Usuário:Hyperxzy/AjustesPlus#Verificador|a documentação]].',
 	'pref-verificador-invalido': 'O endereço do verificador precisa começar com https://.',
 	'pref-gravar': 'Gravar',
 	'pref-padrao': 'Voltar ao padrão',

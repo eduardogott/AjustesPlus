@@ -1,4 +1,4 @@
-Lista dos ajustes do [[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]] (versão 0.1.0), na ordem em que rodam, com exemplos de antes e depois. Cada um pode ser desligado nas preferências do painel. Os marcados como '''sinalização''' não alteram o texto: só aparecem no painel.
+Lista dos ajustes do [[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]] (versão 0.1.1), na ordem em que rodam, com exemplos de antes e depois. Cada um pode ser desligado nas preferências do painel. Os marcados como '''sinalização''' não alteram o texto: só aparecem no painel.
 
 <small>Página gerada a partir de [https://github.com/eduardogott/AjustesPlus/blob/main/docs/ajustes.wiki docs/ajustes.wiki]; edições feitas aqui são substituídas na próxima atualização.</small>
 

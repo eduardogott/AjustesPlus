@@ -134,7 +134,7 @@ A política de segurança (CSP) da pt.wikipedia limita os sites que um script po
 | Chave | Padrão | Uso |
 |---|---|---|
 | `desligados` | `[]` | Ajustes que não rodam |
-| `verificador` | `''` | Endereço do verificador no Toolforge |
+| `verificador` | `https://ajustesplus-ptwiki.toolforge.org` | Endereço do verificador no Toolforge |
 | `pedirCaptura` | `false` | Arquivo preventivo pede capturas novas (pelo verificador) |
 | `diasCaptura` | `365` | Distância máxima entre a captura e a acessodata |
 | `limiteConsultas` | `80` | Consultas externas por execução |

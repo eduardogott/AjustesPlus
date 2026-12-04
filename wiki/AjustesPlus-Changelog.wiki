@@ -1,6 +1,10 @@
-Histórico de versões do [[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]]. Cada versão tem uma âncora com o próprio número, por exemplo <code><nowiki>[[/Changelog#0.1.0]]</nowiki></code>.
+Histórico de versões do [[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]]. Cada versão tem uma âncora com o próprio número, por exemplo <code><nowiki>[[/Changelog#0.1.1]]</nowiki></code>.
 
 <small>Página gerada automaticamente a partir do [https://github.com/eduardogott/AjustesPlus/blob/main/CHANGELOG.md CHANGELOG.md] do repositório; edições feitas aqui são substituídas na próxima atualização.</small>
+
+== <span id="0.1.1"></span>0.1.1 — 04/12/2026 ==
+
+* O verificador de ligações agora está no Toolforge, em [https://ajustesplus-ptwiki.toolforge.org ajustesplus-ptwiki.toolforge.org], e vem configurado por padrão. Quem quiser desligá-lo apaga o endereço nas preferências.
 
 == <span id="0.1.0"></span>0.1.0 — 29/11/2026 ==
 

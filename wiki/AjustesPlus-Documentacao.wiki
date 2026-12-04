@@ -4,7 +4,7 @@
 |autor              = [[Usuário:Hyperxzy|Hyperxzy]]
 |estado             = beta
 |temas              = Todos
-|versão             = [[/Changelog#0.1.0|0.1.0]]
+|versão             = [[/Changelog#0.1.1|0.1.1]]
 |código             = [[Usuário:Hyperxzy/Scripts/AjustesPlus-loader.js]]
 |github             = eduardogott/AjustesPlus
 }}
@@ -76,7 +76,7 @@ O navegador impõe dois limites a qualquer script:
 
 O '''verificador''' é um serviço pequeno, sem dependências, que faz essas consultas no [[wikitech:Help:Toolforge|Toolforge]]. O código e as instruções estão em [https://github.com/eduardogott/AjustesPlus/tree/main/servicos/verificador servicos/verificador].
 
-Com o endereço dele nas preferências:
+O AjustesPlus já vem configurado com o verificador em [https://ajustesplus-ptwiki.toolforge.org ajustesplus-ptwiki.toolforge.org]; para desligá-lo, apague o endereço nas preferências. Com ele:
 * '''Corrigir urlmorta''' também troca ''sim'' ↔ ''não'' conforme a ligação responde, só com resposta clara: 200, 404/410 ou domínio que não existe;
 * '''Encurtadores''' troca a ligação encurtada pelo endereço final;
 * '''Arquivo para URL morta''' e '''Arquivo preventivo''' também procuram no Arquivo.pt, consultado primeiro para sites .pt;

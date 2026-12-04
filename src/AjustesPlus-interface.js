@@ -471,7 +471,7 @@ AP.abrirPreferencias = function () {
 		$( '<label class="ap-pref">' ).append( msg( 'pref-limite-consultas' ), ' ', $( '<input type="number" name="limiteConsultas" min="0" step="10">' ).val( AP.config.limiteConsultas ) ),
 		$( '<label class="ap-pref">' ).append( msg( 'pref-dias-captura' ), ' ', $( '<input type="number" name="diasCaptura" min="1" step="30">' ).val( AP.config.diasCaptura ) ),
 		$( '<label class="ap-pref">' ).append( msg( 'pref-verificador' ), $( '<br>' ),
-			$( '<input type="url" name="verificador" class="ap-largo" placeholder="https://….toolforge.org">' ).val( AP.config.verificador ),
+			$( '<input type="url" name="verificador" class="ap-largo" placeholder="https://ajustesplus-ptwiki.toolforge.org">' ).val( AP.config.verificador ),
 			$( '<br>' ), $( '<small>' ).html( mensagemHtml( msg( 'pref-verificador-desc' ) ) ) )
 	);
 	$d.append( $outros );

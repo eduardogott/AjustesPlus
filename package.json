@@ -1,6 +1,6 @@
 {
 	"name": "ajustesplus",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "AjustesPlus: ajustes de manutenção com um clique (fontes mortas, arquivamento, referências, ligações, wikitexto) para a Wikipédia em português",
 	"license": "MIT",

@@ -22,7 +22,7 @@
 
 var AP = window.ajustesplus = window.ajustesplus || {};
 
-AP.version = '0.1.0';
+AP.version = '0.1.1';
 
 function estender( alvo ) {
 	[].slice.call( arguments, 1 ).forEach( function ( o ) {
@@ -64,7 +64,7 @@ AP.padroes = {
 	paginaDoc: 'Usuário:Hyperxzy/AjustesPlus',
 	paginaFnf: 'Wikipédia:Fontes não confiáveis/Lista',
 	paginaVeiculos: '',
-	verificador: '',
+	verificador: 'https://ajustesplus-ptwiki.toolforge.org',
 	pedirCaptura: false,
 	diasCaptura: 365,
 	limiteConsultas: 80,

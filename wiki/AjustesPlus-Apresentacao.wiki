@@ -1,5 +1,5 @@
 == AjustesPlus: ajustes de manutenção com um clique ==
-Olá a todos. Apresento o '''[[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]]''' (versão 0.1.0), um script de usuário para quem arruma artigos.
+Olá a todos. Apresento o '''[[Usuário:Hyperxzy/AjustesPlus|AjustesPlus]]''' (versão 0.1.1), um script de usuário para quem arruma artigos.
 
 '''De onde veio.''' O [[Usuário:Dbastro/Ajustes.js|Ajustes.js]], de [[Usuário:Dbastro|Dbastro]] e [[Usuário:Luizdl|Luizdl]], provou como um botão de "ajustes automáticos" no editor poupa trabalho. O AjustesPlus parte dessa ideia, com os devidos créditos, e cobre o que o Ajustes.js não faz: fontes mortas e arquivamento, limpeza de URLs, estrutura das referências e sinalizações sobre a qualidade das fontes. Os dois convivem: o AjustesPlus não repete a tradução de citações nem a uniformização de datas do Ajustes.js.
 

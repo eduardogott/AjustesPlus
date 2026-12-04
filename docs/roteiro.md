@@ -17,7 +17,7 @@ Os 30 ajustes e sinalizações escolhidos para a primeira versão (ver [ajustes.
 
 ## A fazer
 
-- Hospedar o verificador no Toolforge e pôr o endereço como padrão, se a comunidade quiser.
+
 - Captura nova com resultado na mesma execução: pedir ao Internet Archive e esperar a captura, com barra de progresso, em vez de pedir para rodar de novo.
 - archive.today como terceira fonte de capturas (não tem API pública; talvez pelo verificador).
 - Lista de veículos numa página da wiki editável pela comunidade (o código já lê `paginaVeiculos`).

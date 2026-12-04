@@ -2,6 +2,10 @@
 
 O AjustesPlus segue o [versionamento semântico](https://semver.org/lang/pt-BR/), como o Ronda e o EADtools: `MAIOR.MENOR.CORREÇÃO`. Uma versão nova de ajuste ou de interface sobe o MENOR; uma correção sobe a CORREÇÃO.
 
+## 0.1.1 — 04/12/2026
+
+- O verificador de ligações agora está no Toolforge, em [ajustesplus-ptwiki.toolforge.org](https://ajustesplus-ptwiki.toolforge.org), e vem configurado por padrão. Quem quiser desligá-lo apaga o endereço nas preferências.
+
 ## 0.1.0 — 29/11/2026
 
 Primeira versão. Inspirada no [Ajustes.js](https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Dbastro/Ajustes.js) de Dbastro e Luizdl.

@@ -18,7 +18,7 @@
 
 var AP = window.ajustesplus = window.ajustesplus || {};
 
-AP.version = '0.1.0';
+AP.version = '0.1.1';
 
 /* ---------- utilidades gerais ---------- */
 
@@ -73,7 +73,7 @@ AP.padroes = {
 	// Página JSON opcional com veículos extras (mesmo formato de AP.veiculos)
 	paginaVeiculos: '',
 	// Endereço do verificador de ligações no Toolforge (servicos/verificador); vazio = sem verificador
-	verificador: '',
+	verificador: 'https://ajustesplus-ptwiki.toolforge.org',
 	// Pede ao Internet Archive para capturar as páginas sem arquivo
 	pedirCaptura: false,
 	// Arquivo preventivo: aceita capturas até este número de dias da data de acesso

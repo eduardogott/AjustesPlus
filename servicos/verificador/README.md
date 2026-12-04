@@ -47,10 +47,10 @@ Testes: `npm run test:servico` (ou `python3 -m unittest discover -s servicos/ver
 
 ## No Toolforge
 
-1. Crie a ferramenta (ex.: `ajustesplus`) em [toolsadmin](https://toolsadmin.wikimedia.org/) e entre nela: `become ajustesplus`.
+1. Crie a ferramenta (ex.: `ajustesplus-ptwiki`) em [toolsadmin](https://toolsadmin.wikimedia.org/) e entre nela: `become ajustesplus-ptwiki`.
 2. Copie o `app.py` para `~/www/python/src/app.py`.
 3. Inicie: `webservice python3.11 start`.
-4. Teste: `https://ajustesplus.toolforge.org/estado?url=https://example.com`.
-5. No AjustesPlus, em **Preferências → Verificador de ligações**, ponha `https://ajustesplus.toolforge.org`.
+4. Teste: `https://ajustesplus-ptwiki.toolforge.org/estado?url=https://example.com`.
+5. No AjustesPlus, em **Preferências → Verificador de ligações**, ponha `https://ajustesplus-ptwiki.toolforge.org`.
 
 Só usa a biblioteca padrão do Python; não há `requirements.txt` para instalar.
